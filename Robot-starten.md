@@ -44,5 +44,5 @@ Zum Fahren muss noch enable gedrückt werden
 ggf: 
 * 		ros2 topic echo /barcode >> exampledatei.txt
 
-$\rightarrow$
+$\rightarrow$ The robot is now started :)
 
