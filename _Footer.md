@@ -1,1 +1,1 @@
-sänks for reading out wiki. You can find out more about us at: https://bento-robotics.github.io/website/
+sänks for reading our wiki. You can find out more about us at: https://bento-robotics.github.io/website/
