@@ -5,12 +5,12 @@
 
 1. **Terminal:**
 
-```ssh bento@192.168.69.0```  
+*     ssh bento@192.168.69.0 
 
 * Passwort: robocup  
 * 		./enable.sh  
 *     docker attach rosHumble  
-* ros2 launch edu_robot bento-box.launch.py  
+*     ros2 launch edu_robot bento-box.launch.py  
 
 2. **Terminal (Kameras)**
 
