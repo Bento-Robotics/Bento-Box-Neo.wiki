@@ -5,7 +5,7 @@
 
 1. **Terminal:**
 
-*     ssh bento@192.168.69.0 
+*     ssh bento@192.168.47.0 
 
 * Passwort: robocup  
 * 		./enable.sh  
