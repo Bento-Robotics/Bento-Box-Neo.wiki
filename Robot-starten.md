@@ -53,8 +53,13 @@ ros2 launch TunnelVision barcode_reader.launch.py
 `ssh nutzer@addresse [command]`  
 *Öffnet ein Terminal über eine Netzwerkverbindung*
 > **Bsp.**
-> ```
+> ```shell
+> # Wlanverbindung
 > ssh bento@192.168.47.0
+> ```
+> ```shell
+> # Kabelverbindung
+> ssh bento@192.168.55.1
 > ```
 
 ## Docker Exec
