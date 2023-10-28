@@ -68,4 +68,4 @@ Die software ist soweit ich sehe auch sehr seltsam gestaltet.
 ```shell
 ros2 launch sllidar_ros2 sllidar_a1_launch.py
 ```
-*funktioniert nur wenn der lidar `/dev/ttyUSB0` ist → alle usb→uart geräte raus und lidar zuerst einstecken*
+*funktioniert nur wenn der lidar `/dev/ttyUSB0` ist ⇒ alle usb→uart geräte raus und lidar zuerst einstecken*
