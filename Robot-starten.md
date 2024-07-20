@@ -2,9 +2,9 @@
 > Bento-box startet ihre Software automatisch via Docker.
 > Alles braucht so ~30sek um vollständig hochzufahren, seid geduldig!
 > > WiFi SSID: `Bento Box`  
-> > WiFi Passwd: `BentoBox`  
-> > Robot Usrname: `bento`  
-> > Robot Passwd: `robocup`  
+> > WiFi Password: `BentoBox`  
+> > Robot Username: `bento`  
+> > Robot Password: `robocup`  
 
 > [!IMPORTANT]
 > Der 5V Regler ist zu schwach für die Elektronik,
