@@ -1,27 +1,25 @@
 > [!NOTE]
 > Bento-box startet ihre Software automatisch via Docker.
 > Alles braucht so ~30sek um vollständig hochzufahren, seid geduldig!
-> > WiFi SSID: `Bento Box`  
-> > WiFi Password: `BentoBox`  
+> > WiFi SSID: `Bento-Box`  
+> > WiFi Password: `Bento-Box`  
 > > Robot Username: `bento`  
 > > Robot Password: `robocup`  
 
 > [!IMPORTANT]
 > Der 5V Regler ist zu schwach für die Elektronik,
-> und der Hohlstecker hat den falschen Durchmesser auf der Innenseite.  
-> Daraus folgt, dass man den Jetson nach einschalten des Hauptschalters mehrfach ein- und aus-stecken muss,  
+> Daraus folgt, dass man den Jetson manchmal nach einschalten des Hauptschalters mehrfach ein- und aus-stecken muss,  
 > bis die grüne LED beim micro-USB Port leuchtet.  
 > > In seltenen fällen leuchtet sie obwohl der Jetson nicht startet,  
-> > das erkennt man daran, dass das "Bento Box" WLAN nicht erscheint.
+> > das erkennt man daran, dass das "Bento-Box" WLAN nicht erscheint.
  
 > [!IMPORTANT]
-> `enable.sh` sendet das 5V enable signal, wird aber nicht automatisch aufgerufen.  
-> Wegen einem Elektronikfehler wird das Signal ohne konkretes ein/ausschalten parasitär eingeschaltet.  
-> Falls der Roboter plötzlich nicht mehr enablet, einmal ausführen!  
+> Der Nummer 1 Fehler wenn es nicht Fährt: Not-Aus ist eingeschaltet oder Throttle-hebel ist auf 0 gestellt.
+> **Ohne scherz, der Fehler passiert jedem dauernd, schau immer zuerst nach!**
 
 # Lanch config ändern
 > Um an den gelaunchten Nodes zu basteln,  
-> verändere die launch file oder parameter unter `~/bento-box/container/launch-content/`,  
+> verändere die launch file oder parameter unter `~/Bento-Box/container/launch-content/`,  
 > und restarte den Container mit `docker restart bento-box-ros`.  
 
 # Manueller Override
@@ -34,8 +32,8 @@ cd ~/bento-box/container
 docker-compose down # software-cotainer stillgelegt
 
 # software test beispiel:
-./enable.sh # entsperrt motorcontroller
-docker run -it --network=host --privileged --rm rosbox:robot ros2 launch edu_robot bento-box.launch.py # https://github.com/Bento-Robotics/rosbox
+docker run -it --network=host --privileged --rm rosbox:robot ros2 launch bento_drive example.launch.py
+# https://github.com/Bento-Robotics/rosbox
 
 # software-cotainer wieder herrichten
 cd ~/bento-box/container
@@ -51,18 +49,25 @@ rqt
 *Wenn kein Bild: Plugins > Visualization*
 
 # Steuerung
-> https://github.com/Bento-Robotics/edu_robot_control/
+> https://github.com/Bento-Robotics/bento_teleop
 ```shell
-# Für Joystick:
-# Auf PC/Bento-Box:
-ros2 launch edu_robot_control bento_remote_joystick.launch.py
+# Auf PC:
+ros2 launch bento_teleop teleop.launch.py
 ```
+
+***oder***
+
+> https://github.com/Bento-Robotics/Bento-Operation
+> *startet alles (inklusive Kamera-anzeige und TunnelVision)*
 ```shell
-# Für Controller:
-# Auf PC/Bento-Box:
-ros2 launch edu_robot_control bento_remote_gamepad.launch.py
+cd pfad/zu/Bento-Operation
+docker-compose up
 ```
-*Zum Fahren muss noch enable gedrückt werden*
+
+> [!NOTE]
+> *Zum Fahren muss noch enable gedrückt werden*
+
+
 
 # QR-code leser
 > https://github.com/bento-Robotics/tunnelvision
