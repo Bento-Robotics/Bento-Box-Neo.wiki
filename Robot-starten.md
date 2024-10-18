@@ -12,6 +12,15 @@
 > bis die grüne LED beim micro-USB Port leuchtet.  
 > > In seltenen fällen leuchtet sie obwohl der Jetson nicht startet,  
 > > das erkennt man daran, dass das "Bento-Box" WLAN nicht erscheint.
+
+> [!IMPORTANT]
+> Manchmal scheitert der startup des USB-systems des Jetsons.  
+> Um zu überprüfen ob es richtig hochgefahren ist, könnt ihr:  
+> ```shell
+> # Auf Bento-Box:
+> lsusb
+> ```
+> Wenn nur wenige geräte angezeigt werden müsst ihr den Jetson neu starten.
  
 > [!IMPORTANT]
 > Der Nummer 1 Fehler wenn es nicht Fährt: Not-Aus ist eingeschaltet oder Throttle-hebel ist auf 0 gestellt.
