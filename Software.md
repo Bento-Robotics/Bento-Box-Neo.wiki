@@ -1,21 +1,17 @@
 # Software
-Alle software ist im ROS container, [rosbox](https://github.com/Bento-Robotics/rosbox).
-Nur die Konfiguration ist pro Roboter anders.
+Alles ROS Software läuft innerhalb docker container,   
+nur die Konfiguration (zB. Netzwerk, WLAN, CAN) läuft direkt auf dem Computer.  
+Der container wird aus den [Anweisungen im container Ordner](https://github.com/Bento-Robotics/Bento-Box/tree/main/container) von `docker compose` gebastelt und verwaltet.  
 
 ## Installation
-```shell
-# Auf roboter:
-sudo apt install docker docker-compose git systemd-networkd -y
-git clone https://github.com/Bento-Robotics/Bento-Box.git
-sudo ./Bento-Box/networking/setup.sh #richtet Netzwerk mit Networkmanager ein
-cd Bento-Box/container
-docker-compose up #alternativ zuvor `sudo usermod -aG $USER docker` und neu starten machen, sonst braucht dieser Befehl sudo
-```
-
+Zunächst muss mit dem `raspberry pi imager` eine SD Karte mit `Pi OS Lite 64bit` hergestellt werden.  
+Sobald man Internetzugang und ssh-zugriff hat,  
+folge der Softwareinstallationsanleitung des [Readme im system-files Ordner](https://github.com/Bento-Robotics/Bento-Box/tree/main/system-files#readme).  
+Das wars dann auch schon :)
 
 # Parameter ändern
-Mit den parameter Dateien kann vieles einstellen.  
-z.B. bei über/unterbelichtung der Kameras oder zu wenig drehmoment bei den Motoren
+Die Parameter-Dateien beschreiben den Roboter für ROS, mit ihnen ist alles eingestellt.  
+z.B. über/unterbelichtung der Kameras oder zu wenig drehmoment bei den Motoren  
 Man findet sie unter [/container/launch-content/parameters/](https://github.com/Bento-Robotics/Bento-Box/blob/main/container/launch-content/parameters/),  
 und kann sie am Roboter folgendermaßen ändern:
 ```shell
@@ -23,7 +19,7 @@ nano ~/Bento-Box/container/launch-content/parameters/xxx.yaml
 ```
 
 ## Änderungen übernehmen
-Die Dateien im `launch-content` Ordner wird nicht direkt benutzt,  
+Die Dateien im `launch-content` Ordner werden nur beim Start der Software geladen,  
 man muss den container neu starten damit änderungen übernommen werden
 ```shell
 docker restart bento-box-ros
