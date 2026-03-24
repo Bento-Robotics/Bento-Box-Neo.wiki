@@ -32,8 +32,8 @@
 | Alu Servo Horn 4PCS Red 25T Arm             | 3.15 €    | 1     | Servo Koppler Arm                                                                                                      |
 | Makerbeam starter kit                       | 117.95 €  | 1     | Man bracht nur 2x 30cm, 2x 10cm, 10x 6cm, 8x "L" Metallplatten<br>& eine Tüte Makerbeamschrauben                       |
 | **#  Sonstige Elektronik**                  |           |       |                                                                                                                        |
-| EduArt Motorcontroller                      | viel..    | 3     | Gesponsort von Prof. May / EduArt                                                                                      |
-| EduArt Raspbery Pi shield                   | viel..    | 1     | Gesponsort von Prof. May / EduArt                                                                                      |
+| EduArt Motorcontroller                      | 80 €      | 3     | Gesponsort von Prof. May / EduArt                                                                                      |
+| EduArt Raspbery Pi shield                   | 160 €     | 1     | Gesponsort von Prof. May / EduArt                                                                                      |
 | Faulhaber 2232U018S IEH2-512 22GPT 89:1     | viel..    | 6     | Gesponsort von Faulhaber                                                                                               |
 | JST PH crimp kit                            | 7.99 €    | 1     | Signalkabel stecker                                                                                                    |
 | JST XH crimp kit                            | 7.99 €    | 1     | Stromkabel stecker                                                                                                     |
